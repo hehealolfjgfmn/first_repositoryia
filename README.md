@@ -1,2 +1,1 @@
-# first_repositoryia
-me repositoryae
+Before opening file you
